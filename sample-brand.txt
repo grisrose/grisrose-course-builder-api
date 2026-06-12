@@ -1,0 +1,15 @@
+BRAND BRIEF — Northwind Bank
+
+Northwind Bank is a mid-sized European retail and corporate bank. Our brand is
+trustworthy, modern, and human — we explain serious things in plain language and
+never talk down to people.
+
+Visual identity:
+- Primary colour: deep teal, around #0F5C5A
+- Secondary / accent: warm amber, around #E8A33D
+- Logo: a stylised compass rose (the "northwind")
+- Typography: we use a confident serif for headlines and a clean sans-serif for
+  body text. Open, generous spacing.
+
+Tone of voice: calm, direct, and reassuring. We are precise about rules and
+risk, but we keep sentences short and avoid jargon where we can.

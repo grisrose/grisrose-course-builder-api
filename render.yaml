@@ -1,0 +1,14 @@
+# Render Blueprint — deploys the Course Builder backend (FastAPI pipeline API).
+# Deploy via the Render dashboard (Blueprints → New Blueprint Instance) and set
+# ANTHROPIC_API_KEY as a secret env var in the dashboard — never commit it.
+services:
+  - type: web
+    name: course-builder-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false   # set this in the Render dashboard (secret) — never commit it
